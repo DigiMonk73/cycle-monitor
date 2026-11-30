@@ -25,3 +25,6 @@ Thumbs.db
 
 # Debug
 *.log
+
+# Claude Code: local permission rules, one computer only (never commit)
+.claude/settings.local.json
